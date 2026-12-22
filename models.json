@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "levels": {
     "light": [
       {
@@ -9,7 +9,12 @@
         "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
         "size": 2740937888,
         "released": "2026-02",
-        "notes": "Fast on 8 GB computers."
+        "notes": "Fast on 8 GB computers. Sees pictures.",
+        "mmproj": {
+          "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/mmproj-F16.gguf",
+          "sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864",
+          "size": 672423616
+        }
       }
     ],
     "everyday": [
@@ -20,7 +25,12 @@
         "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
         "size": 5680522464,
         "released": "2026-02",
-        "notes": "Best small model for most computers."
+        "notes": "Best small model for most computers. Sees pictures.",
+        "mmproj": {
+          "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/main/mmproj-F16.gguf",
+          "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
+          "size": 918166080
+        }
       }
     ],
     "plus": [
@@ -31,7 +41,12 @@
         "sha256": "f2c28b3dc4776931ac6f879e11f203dec637ea0f14267a86ec8f6165f63f293f",
         "size": 16947541728,
         "released": "2026-03",
-        "notes": "Uses about 4B per word, so it's fast."
+        "notes": "Uses about 4B per word, so it's fast. Sees pictures.",
+        "mmproj": {
+          "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/mmproj-F16.gguf",
+          "sha256": "418a6d8723067cd712235facbbc5cba6c8fbbd413fc1292d2aace5a027d5a42f",
+          "size": 1193058784
+        }
       }
     ],
     "strong": [
@@ -42,7 +57,12 @@
         "sha256": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
         "size": 22134528992,
         "released": "2026-04",
-        "notes": "Same model as the Mac; uses about 3B per word."
+        "notes": "Same model as the Mac; uses about 3B per word. Sees pictures.",
+        "mmproj": {
+          "url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/resolve/main/mmproj-F16.gguf",
+          "sha256": "8971ee4f331ff0a4c609374f32984b3d4e6dc086c0aa35f1d637fad1829e887f",
+          "size": 899283680
+        }
       }
     ]
   }
